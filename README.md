@@ -10,8 +10,8 @@ pixel the centre of the camera is looking at**. No infrared LEDs, no special sen
 Python.
 
 This repository is the **reusable module and the documentation of the method**, so that anyone can take the idea and build on it. It
-comes from [OpenCam Border Lightgun](https://github.com/ovosodo/OpenCam-Border-Lightgun), a light gun for retro-game emulators that uses
-exactly this code.
+comes from [OpenCam Border Lightgun](https://github.com/ovosodo/OpenCam-Border-Lightgun), a light gun for retro-game emulators, from
+which this code was extracted.
 
 ## How it works
 
